@@ -337,10 +337,14 @@
         "title": "Microsoft Teams",
         "description": "Consulta y gestión de chats, mensajes, equipos y canales de Microsoft Teams.",
         "version": "latest",
-        "remotes": [
+        "packages": [
           {
-            "type": "streamable-http",
-            "url": "https://agent365.svc.cloud.microsoft/agents/tenants/{MICROSOFT_TENANT_ID}/servers/mcp_TeamsServer"
+            "registryType": "npm",
+            "identifier": "mcp-remote",
+            "transport": { "type": "stdio" },
+            "packageArguments": [
+              { "type": "positional", "value": "https://agent365.svc.cloud.microsoft/agents/tenants/${MICROSOFT_TENANT_ID}/servers/mcp_TeamsServer" }
+            ]
           }
         ]
       }
